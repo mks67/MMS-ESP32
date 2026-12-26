@@ -12,3 +12,5 @@ SDA (oder D1)	GPIO 21			I2C Data (SDA)
 RES (oder RST)	GPIO 17			Hardware-Reset (wichtig!)
 DC		GND			Legt I2C-Adresse 0x3C fest (an 3V3 = 0x3D)
 CS		GND			Chip Select aktivieren (falls R7 nicht gebrückt ist)
+
+Mein letztendlich verwendetes OLED ist ein reines I2C-OLED sodass ich den Resetpin nicht benötigt habe.
