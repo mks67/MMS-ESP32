@@ -1,0 +1,51 @@
+#include <Wire.h>
+
+#define SDA_PIN 21
+#define SCL_PIN 22
+#define OLED_RES 17
+
+void setup() {
+  Serial.begin(115200);
+  while (!Serial);
+
+  // SSD1309 Hardware-Reset ausführen, damit er auf I2C reagiert
+  pinMode(OLED_RES, OUTPUT);
+  digitalWrite(OLED_RES, LOW);
+  delay(50);
+  digitalWrite(OLED_RES, HIGH);
+  delay(50);
+
+  Wire.begin(SDA_PIN, SCL_PIN);
+  Serial.println("\nI2C-Scanner gestartet...");
+}
+
+void loop() {
+  byte error, address;
+  int nDevices = 0;
+
+  Serial.println("Scanne I2C-Bus...");
+
+  for (address = 1; address < 127; address++) {
+    Wire.beginTransmission(address);
+    error = Wire.endTransmission();
+
+    if (error == 0) {
+      Serial.print("I2C-Geraet gefunden unter Adresse 0x");
+      if (address < 16) Serial.print("0");
+      Serial.println(address, HEX);
+      nDevices++;
+    } else if (error == 4) {
+      Serial.print("Unbekannter Fehler an Adresse 0x");
+      if (address < 16) Serial.print("0");
+      Serial.println(address, HEX);
+    }
+  }
+
+  if (nDevices == 0) {
+    Serial.println("Keine I2C-Geraete gefunden!\n");
+  } else {
+    Serial.println("Scan abgeschlossen.\n");
+  }
+
+  delay(3000);
+}

@@ -1,0 +1,14 @@
+
+Verdrahtung am ESP32-WROOM (Hardware-I2C) mit den OLED-Display die I2C und SPI können
+
+Anders als beim kleinen SSD1306 braucht der SSD1309 zwingend ein Reset-Signal (RES) beim Start, sonst bleibt der Bildschirm dunkel.
+
+SSD1309 Pin	ESP32-WROOM Pin		Funktion
+
+GND		GND			Masse
+VCC		3V3			Stromversorgung (3,3 V)
+SCL (oder D0)	GPIO 22			I2C Clock (SCL)
+SDA (oder D1)	GPIO 21			I2C Data (SDA)
+RES (oder RST)	GPIO 17			Hardware-Reset (wichtig!)
+DC		GND			Legt I2C-Adresse 0x3C fest (an 3V3 = 0x3D)
+CS		GND			Chip Select aktivieren (falls R7 nicht gebrückt ist)
