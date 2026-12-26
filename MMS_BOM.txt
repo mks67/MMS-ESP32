@@ -1,7 +1,7 @@
 Partlist exported from MMS at 26.12.2026 02:21
 
 Reference Designators Quantity Description                                                   Package        Value             
-C1                    1        POLARIZED CAPACITOR THT		                             E5-8,5         100µF/35V                                                                                                  
+C1                    1        POLARIZED CAPACITOR THT		                                   E5-8,5         100µF/35V                                                                                                  
 C2, C3                2        POLARIZED CAPACITOR THT                                       E5-4           10µF/35V                                                                                                    
 C4, C5                2        POLARIZED CAPACITOR THT                                       E5-4           22µF/10V                                                                                                  
 D1, D2                2        DIODE THT                                                     D-5            1N4148                                                                                                    
@@ -14,10 +14,10 @@ OC1, OC2, OC3         3        SHARP OPTO COUPLER                               
 OLED                  1        PIN HEADER                                                    1X04                                                                                                                    
 PUMPE                 1        4 Position Wire to Board Terminal Block AMP 282837-4                                                  
 PUMP-POTI, SPIT-POTI  2        PIN HEADER                                                    1X03                                                                                                                   
-R1, R2, R3            3        RESISTOR 0.25W THT						            330R                                                                                                         
-R4, R5, R6            3        RESISTOR	0.25W THT						            4k7                                                                                                      
+R1, R2, R3            3        RESISTOR 0.25W THT						                                                330R                                                                                                         
+R4, R5, R6            3        RESISTOR	0.25W THT						                                                4k7                                                                                                      
 REL1, REL2            2        RELAY                                                         NA             V23079-A1001-B201                                                                                          
-RELAIS1               1        2 Position Wire to Board Terminal Block AMP 282837-2 			    Coolant                                                       
-RELAIS2               1        2 Position Wire to Board Terminal Block AMP 282837-2 			    Air                                                          
+RELAIS1               1        2 Position Wire to Board Terminal Block AMP 282837-2 			                                                          
+RELAIS2               1        2 Position Wire to Board Terminal Block AMP 282837-2 			                                                               
 SWITCH                1        PIN HEADER                                                    1X06                                                                                                                       
                                                                                
